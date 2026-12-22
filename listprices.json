@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:48:35.441Z",
+  "updatedAt": "2026-12-22T20:53:35.606Z",
   "prices": {
     "SE:St1": {
       "country": "SE",
@@ -9,7 +9,7 @@
       "price": 22.79,
       "date": "2026-12-22",
       "source": "https://st1.se/foretag/listpris",
-      "fetchedAt": "2026-12-22T12:48:33.629Z"
+      "fetchedAt": "2026-12-22T20:53:33.268Z"
     },
     "SE:Circle K": {
       "country": "SE",
@@ -19,7 +19,7 @@
       "price": 22.54,
       "date": "2026-12-22",
       "source": "https://www.circlek.se/foretag/drivmedel/priser",
-      "fetchedAt": "2026-12-22T12:48:34.171Z"
+      "fetchedAt": "2026-12-22T20:53:33.974Z"
     },
     "SE:Preem": {
       "country": "SE",
@@ -29,7 +29,7 @@
       "price": 22.54,
       "date": "2026-12-22",
       "source": "https://www.preem.se/foretag/listpriser/",
-      "fetchedAt": "2026-12-22T12:48:34.648Z"
+      "fetchedAt": "2026-12-22T20:53:34.567Z"
     },
     "SE:OKQ8": {
       "country": "SE",
@@ -39,7 +39,7 @@
       "price": 22.54,
       "date": "2026-12-22",
       "source": "https://www.okq8.se/foretag/priser/",
-      "fetchedAt": "2026-12-22T12:48:35.440Z"
+      "fetchedAt": "2026-12-22T20:53:35.606Z"
     }
   }
 }
