@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:22:21.461Z",
+  "updatedAt": "2026-12-25T20:38:16.785Z",
   "prices": {
     "SE:St1": {
       "country": "SE",
@@ -7,9 +7,9 @@
       "currency": "SEK",
       "fuel": "diesel",
       "price": 22.89,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "https://st1.se/foretag/listpris",
-      "fetchedAt": "2026-12-24T20:42:38.655Z"
+      "fetchedAt": "2026-12-25T20:38:14.930Z"
     },
     "SE:Circle K": {
       "country": "SE",
@@ -19,7 +19,7 @@
       "price": 22.89,
       "date": "2026-12-23",
       "source": "https://www.circlek.se/foretag/drivmedel/priser",
-      "fetchedAt": "2026-12-25T12:22:19.812Z"
+      "fetchedAt": "2026-12-25T20:38:15.436Z"
     },
     "SE:Preem": {
       "country": "SE",
@@ -29,7 +29,7 @@
       "price": 22.89,
       "date": "2026-12-23",
       "source": "https://www.preem.se/foretag/listpriser/",
-      "fetchedAt": "2026-12-25T12:22:20.263Z"
+      "fetchedAt": "2026-12-25T20:38:15.891Z"
     },
     "SE:OKQ8": {
       "country": "SE",
@@ -39,7 +39,7 @@
       "price": 22.89,
       "date": "2026-12-23",
       "source": "https://www.okq8.se/foretag/priser/",
-      "fetchedAt": "2026-12-25T12:22:21.461Z"
+      "fetchedAt": "2026-12-25T20:38:16.785Z"
     }
   }
 }
